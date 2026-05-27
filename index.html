@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>ISU OS® | The Alignment System for Leaders – Fraser Hay</title>
+    <meta name="description" content="ISU OS® – the leadership operating system that eliminates MISALIGNMENT®. Installed, not taught. Book a free Clarity Call with Fraser Hay.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+            background-color: #FFFFFF;
+            color: #1A1A1A;
+            line-height: 1.5;
+            scroll-behavior: smooth;
+        }
+
+        /* Typography */
+        h1, h2, h3 {
+            font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+            font-weight: 500;
+            letter-spacing: -0.02em;
+        }
+
+        h1 {
+            font-size: clamp(2.5rem, 8vw, 4rem);
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+        }
+
+        h2 {
+            font-size: clamp(1.8rem, 5vw, 2.5rem);
+            margin-bottom: 1.25rem;
+        }
+
+        h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        section {
+            padding: 5rem 0;
+            border-bottom: 1px solid #EAEAEA;
+        }
+
+        section:last-of-type {
+            border-bottom: none;
+        }
+
+        .bg-light {
+            background-color: #F9F9F9;
+        }
+
+        .bg-dark {
+            background-color: #1A2A3A;
+            color: white;
+        }
+
+        /* Buttons */
+        .btn-primary {
+            display: inline-block;
+            background-color: #1A2A3A;
+            color: white;
+            font-weight: 600;
+            padding: 1rem 2rem;
+            border-radius: 0;
+            text-decoration: none;
+            font-size: 1.125rem;
+            transition: all 0.2s ease;
+            border: 1px solid #1A2A3A;
+            letter-spacing: -0.01em;
+            cursor: pointer;
+        }
+
+        .btn-primary:hover {
+            background-color: #C6A43F;
+            border-color: #C6A43F;
+            color: #1A1A1A;
+        }
+
+        .btn-secondary {
+            display: inline-block;
+            background-color: transparent;
+            color: #1A2A3A;
+            font-weight: 500;
+            padding: 0.875rem 1.75rem;
+            border-radius: 0;
+            text-decoration: none;
+            font-size: 1rem;
+            border: 1px solid #1A2A3A;
+            transition: all 0.2s ease;
+            cursor: pointer;
+        }
+
+        .btn-secondary:hover {
+            background-color: #1A2A3A;
+            color: white;
+        }
+
+        /* Trust Bar (premium logos placeholder) */
+        .trust-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 2.5rem;
+            margin: 2.5rem 0 1rem;
+            align-items: center;
+        }
+
+        .trust-item {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #5A5A5A;
+            font-weight: 500;
+        }
+
+        /* Cascade diagram */
+        .cascade {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+            margin: 2rem 0;
+        }
+
+        .cascade-step {
+            background: #1A2A3A;
+            color: white;
+            padding: 1rem 1.5rem;
+            font-weight: 500;
+            border-left: 6px solid #C6A43F;
+        }
+
+        /* ISU OS Grid with visual connector */
+        .os-stack {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin: 2.5rem 0;
+        }
+
+        .os-layer {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .layer-card {
+            background: #F4F4F4;
+            padding: 1.5rem;
+            text-align: center;
+            flex: 1;
+            min-width: 160px;
+            border-bottom: 3px solid #C6A43F;
+        }
+
+        .layer-card h4 {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .stack-arrow {
+            font-size: 2rem;
+            color: #C6A43F;
+            margin: 0.5rem 0;
+        }
+
+        /* Testimonials */
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .testimonial-card {
+            background: white;
+            padding: 1.8rem;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.02);
+            border: 1px solid #EAEAEA;
+            transition: transform 0.2s ease;
+        }
+
+        .testimonial-card:hover {
+            transform: translateY(-2px);
+        }
+
+        .testimonial-card p {
+            font-size: 1rem;
+            margin-bottom: 1rem;
+            color: #2C2C2C;
+        }
+
+        .testimonial-author {
+            font-weight: 700;
+            font-size: 0.9rem;
+            color: #1A2A3A;
+        }
+
+        .testimonial-title {
+            font-size: 0.8rem;
+            color: #6B6B6B;
+        }
+
+        /* Process steps */
+        .process-steps {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .step {
+            flex: 1;
+            text-align: center;
+            background: #F9F9F9;
+            padding: 1.5rem;
+        }
+
+        .step-number {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #C6A43F;
+            font-family: monospace;
+        }
+
+        /* FAQ Accordion */
+        .faq-item {
+            border-bottom: 1px solid #E0E0E0;
+            margin-bottom: 1rem;
+        }
+
+        .faq-question {
+            background: none;
+            border: none;
+            width: 100%;
+            text-align: left;
+            padding: 1rem 0;
+            font-weight: 600;
+            font-size: 1.1rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            font-family: inherit;
+        }
+
+        .faq-answer {
+            display: none;
+            padding-bottom: 1rem;
+            color: #4A4A4A;
+        }
+
+        .faq-answer.show {
+            display: block;
+        }
+
+        /* Risk reversal guarantee */
+        .guarantee {
+            background: #F0F4F0;
+            border-left: 4px solid #C6A43F;
+            padding: 1rem 1.5rem;
+            margin-top: 1.5rem;
+            font-weight: 500;
+        }
+
+        /* Final CTA */
+        .final-cta {
+            text-align: center;
+        }
+
+        footer {
+            padding: 2rem 0;
+            text-align: center;
+            font-size: 0.8rem;
+            color: #6B6B6B;
+            border-top: 1px solid #EAEAEA;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 1.25rem;
+            }
+            section {
+                padding: 3rem 0;
+            }
+            .process-steps {
+                flex-direction: column;
+            }
+            .os-layer {
+                flex-direction: column;
+                align-items: stretch;
+            }
+            .stack-arrow {
+                transform: rotate(90deg);
+            }
+        }
+
+        /* Sticky CTA (mobile only) */
+        .mobile-sticky-cta {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: white;
+            padding: 1rem;
+            box-shadow: 0 -2px 10px rgba(0,0,0,0.05);
+            text-align: center;
+            z-index: 100;
+            display: none;
+            border-top: 1px solid #EAEAEA;
+        }
+        @media (max-width: 768px) {
+            .mobile-sticky-cta {
+                display: block;
+            }
+            body {
+                padding-bottom: 80px;
+            }
+        }
+        .mobile-sticky-cta .btn-primary {
+            width: 90%;
+            padding: 0.8rem;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Hero Section -->
+<section style="padding-top: 4rem;">
+    <div class="container">
+        <h1>People don't fail.<br>Conditions do.<br>Leadership defines them.</h1>
+        <p style="font-size: 1.3rem; margin-bottom: 2rem; color: #3A3A3A;">Introducing <strong>ISU OS® – The Alignment System®</strong> for Life, Career & Business.</p>
+        <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+            <a href="#cta" class="btn-primary" id="hero-cta">Book your Clarity Call →</a>
+            <a href="#" class="btn-secondary" id="diagnostic-download">Download MISALIGNMENT® Diagnostic</a>
+        </div>
+        
+        <!-- Trust Bar with recognizable credibility markers -->
+        <div class="trust-bar">
+            <span class="trust-item">📘 20+ books published</span>
+            <span class="trust-item">🌍 4 continents keynote</span>
+            <span class="trust-item">⭐ 36+ verified recommendations</span>
+            <span class="trust-item">🏆 Multi-award-winning entrepreneur</span>
+        </div>
+    </div>
+</section>
+
+<!-- Problem: MISALIGNMENT Cascade -->
+<section>
+    <div class="container">
+        <h2>Most people don't feel stuck because they lack ability.</h2>
+        <p style="font-size: 1.2rem; margin-bottom: 1rem;">They feel stuck because something no longer fits. When pressure hits, decisions stop carrying.</p>
+        <p>That pattern is <strong>MISALIGNMENT®</strong>. It follows a predictable cascade:</p>
+        <div class="cascade">
+            <div class="cascade-step">⚠️ Clarity wobbles → identity drifts</div>
+            <div class="cascade-step">⚡ Signals cross → rhythm collapses</div>
+            <div class="cascade-step">🏗️ Structure cracks → AI amplifies every weakness</div>
+        </div>
+        <p style="margin-top: 1rem; font-weight: 500;">Leaders compensate. Explanations repeat. Execution slows while effort rises.</p>
+    </div>
+</section>
+
+<!-- Solution: ISU OS with visual stacking -->
+<section class="bg-light">
+    <div class="container">
+        <h2>ISU OS® – The Alignment System®</h2>
+        <p>I built ISU OS® to restore the conditions that allow results to carry under pressure. Installed across five inside-out layers:</p>
+        <div class="os-stack">
+            <div class="os-layer">
+                <div class="layer-card"><h4>Clarity</h4><p>What's off, what matters now</p></div>
+                <div class="layer-card"><h4>Identity</h4><p>Who you are when pressure hits</p></div>
+            </div>
+            <div class="stack-arrow">↓</div>
+            <div class="os-layer">
+                <div class="layer-card"><h4>Signal</h4><p>Decisions that align</p></div>
+                <div class="layer-card"><h4>Rhythm</h4><p>Execution cadence</p></div>
+            </div>
+            <div class="stack-arrow">↓</div>
+            <div class="os-layer">
+                <div class="layer-card"><h4>Structure</h4><p>Governance that holds</p></div>
+            </div>
+        </div>
+        <p style="font-style: italic; text-align: center;">4 Stages · One Engine · It Stacks Up®: Pre-Start → Start-Up → Survival → High Growth</p>
+    </div>
+</section>
+
+<!-- Social Proof Tower -->
+<section>
+    <div class="container">
+        <h2>Trusted by leaders worldwide</h2>
+        <div class="testimonial-grid">
+            <div class="testimonial-card">
+                <p>“Fraser’s guidance brought my vision to life. He navigated complex publishing with ease and delivered beyond expectations.”</p>
+                <div class="testimonial-author">Col. Doru Geru (Ret.)</div>
+                <div class="testimonial-title">Former Romanian Police</div>
+            </div>
+            <div class="testimonial-card">
+                <p>“I have had the privilege of knowing Fraser for 24 years. His impact on strategic thinking and marketing innovation is transformative.”</p>
+                <div class="testimonial-author">Paul L.</div>
+                <div class="testimonial-title">Leadership Coach</div>
+            </div>
+            <div class="testimonial-card">
+                <p>“Fraser offers both strategic and tactical insights in a practical step‑by‑step way. Warm, engaging, and incredibly intuitive.”</p>
+                <div class="testimonial-author">Jane Tyson</div>
+                <div class="testimonial-title">Connection Catalyst, Co-author</div>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 2rem;">
+            <span style="background: #F0F0F0; padding: 0.3rem 1.5rem; border-radius: 20px;">36+ verified recommendations on LinkedIn</span>
+        </div>
+    </div>
+</section>
+
+<!-- Founder Authority -->
+<section class="bg-light">
+    <div class="container">
+        <h2>30 years. 20+ books. 4 continents.</h2>
+        <p style="max-width: 700px;">I've spent three decades at the intersection of leadership, marketing, and systems. This isn't a side project – it's my life's work. I don't teach tactics. I install operating systems that make them work.</p>
+        <div style="margin: 2rem 0; display: flex; flex-wrap: wrap; gap: 1.5rem;">
+            <span class="trust-item">🏆 Multi-award-winning entrepreneur</span>
+            <span class="trust-item">📘 Author of "MarTech Simplified" & 20+ others</span>
+            <span class="trust-item">🎙️ Keynote speaker on four continents</span>
+            <span class="trust-item">🤖 Creator of ASK STAX® AI framework</span>
+        </div>
+    </div>
+</section>
+
+<!-- How It Works (installation) -->
+<section>
+    <div class="container">
+        <h2>Installed, not taught.</h2>
+        <div class="process-steps">
+            <div class="step"><div class="step-number">01</div><h3>Clarity Call</h3><p>Diagnose your primary MISALIGNMENT®. Free, no obligation.</p></div>
+            <div class="step"><div class="step-number">02</div><h3>OS Blueprint</h3><p>Map your current state across the five layers.</p></div>
+            <div class="step"><div class="step-number">03</div><h3>Installation</h3><p>We embed ISU OS® into your leadership rhythm.</p></div>
+            <div class="step"><div class="step-number">04</div><h3>You Carry It</h3><p>Decisions carry. Execution flows. AI becomes an asset.</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- Investment with risk reversal guarantee -->
+<section class="bg-light">
+    <div class="container">
+        <h2>The Investment</h2>
+        <p>Most ISU OS® installations begin at <strong>$3,500</strong> (single session diagnostic) to full‑system installations from <strong>$12,500</strong>.<br>
+        The Clarity Call is <strong>free</strong>. You'll know if it's right before any commitment.</p>
+        <div class="guarantee">
+            ✅ 100% Clarity Guarantee: If after your first session you don't see a clear path forward, you pay nothing. No questions asked.
+        </div>
+    </div>
+</section>
+
+<!-- FAQ Accordion -->
+<section>
+    <div class="container">
+        <h2>Answers to your questions</h2>
+        <div class="faq-item">
+            <button class="faq-question">How is this different from EOS or other systems? <span>+</span></button>
+            <div class="faq-answer">EOS gives you tools. ISU OS® restores the conditions. You can use both – but without alignment, no tool carries. ISU OS® is deeper: it diagnoses why tools fail.</div>
+        </div>
+        <div class="faq-item">
+            <button class="faq-question">I'm not a CEO – can this help me? <span>+</span></button>
+            <div class="faq-answer">Yes. The framework applies to any leader (department heads, founders, solo operators) who feels friction between effort and results.</div>
+        </div>
+        <div class="faq-item">
+            <button class="faq-question">Do you work remotely? <span>+</span></button>
+            <div class="faq-answer">Absolutely. Online installation available globally. On-site possible by arrangement.</div>
+        </div>
+    </div>
+</section>
+
+<!-- Final CTA section with anchor -->
+<section class="final-cta bg-dark" id="cta">
+    <div class="container">
+        <h2 style="color: white;">You're not stuck. You're MISALIGNED®.</h2>
+        <p style="margin-bottom: 2rem; color: #DDD;">Let's fix it. One clarity call, and you'll see the path.</p>
+        <a href="#" class="btn-primary" id="final-cta-button" style="background-color: #C6A43F; border-color: #C6A43F; color: #1A1A1A;">Book your FREE Clarity Call →</a>
+        <p style="margin-top: 1.5rem; font-size: 0.8rem; color: #CCC;">No obligation. No push. Just a diagnostic conversation.</p>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p>© 2026 Fraser Hay – ISU OS®, MISALIGNMENT®, The Alignment System®, ASK STAX® are registered trademarks. All rights reserved.<br>
+        <a href="#" style="color: #1A2A3A;">fraserhay.co.uk</a> | <a href="#" style="color: #1A2A3A;">LinkedIn</a> | <a href="#" style="color: #1A2A3A;">Books on Amazon</a></p>
+    </div>
+</footer>
+
+<!-- Mobile Sticky CTA -->
+<div class="mobile-sticky-cta">
+    <a href="#cta" class="btn-primary">Clarity Call →</a>
+</div>
+
+<script>
+    // FAQ accordion
+    document.querySelectorAll('.faq-question').forEach(button => {
+        button.addEventListener('click', () => {
+            const answer = button.nextElementSibling;
+            answer.classList.toggle('show');
+            const span = button.querySelector('span');
+            if (span) span.textContent = answer.classList.contains('show') ? '−' : '+';
+        });
+    });
+
+    // Smooth scroll for CTA anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            const targetId = this.getAttribute('href');
+            if (targetId === '#') return;
+            const target = document.querySelector(targetId);
+            if (target) {
+                e.preventDefault();
+                target.scrollIntoView({ behavior: 'smooth' });
+            }
+        });
+    });
+
+    // Demo download alert
+    const downloadBtn = document.getElementById('diagnostic-download');
+    if (downloadBtn) {
+        downloadBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            alert("Demo: This would download the MISALIGNMENT® Diagnostic PDF.");
+        });
+    }
+
+    // All Clarity Call buttons (including hero and final) show alert – replace with actual Calendly link in final version
+    const callButtons = document.querySelectorAll('#hero-cta, #final-cta-button, .mobile-sticky-cta .btn-primary');
+    callButtons.forEach(btn => {
+        btn.addEventListener('click', (e) => {
+            if (btn.getAttribute('href') === '#') {
+                e.preventDefault();
+            }
+            alert("Demo: This would open Calendly for Fraser Hay's Clarity Call. Replace with your actual booking link.");
+        });
+    });
+</script>
+
+</body>
+</html>
